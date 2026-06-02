@@ -1,0 +1,8 @@
+{
+  "name": "PEA RAYONG Smart Power Calculator",
+  "description": "วิเคราะห์การกินไฟเครื่องใช้ไฟฟ้าจากภาพถ่าย คำนวณอัตราค่าไฟตามมาตรฐาน PEA เปรียบเทียบมิเตอร์ TOU และแนะนำขนาดติดตั้งโซลาร์เซลล์",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
